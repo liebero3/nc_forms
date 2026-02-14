@@ -1,0 +1,275 @@
+{
+    "title": "Neuanmeldung Klasse 5 - Schuljahr 2026/27",
+    "description": "Bitte füllen Sie die folgenden Angaben vor dem Aufnahmegespräch aus.",
+    "share_with_group": "",
+    "questions": [
+        {
+            "text": "Name, Vorname des Kindes",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Geschlecht",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Männlich",
+                "Weiblich",
+                "Divers"
+            ]
+        },
+        {
+            "text": "Konfession",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Schulform-Empfehlung",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Gymnasium (G)",
+                "Gymnasium/Realschule (G/R)",
+                "Sonstige"
+            ]
+        },
+        {
+            "text": "Name des Vaters",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Name der Mutter",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Telefon Festnetz (1)",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "E-Mail Adresse",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Mobil Vater (2)",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Mobil Mutter (3)",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Weitere Nummern",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Welche der Nummern ist für Notfälle immer erreichbar?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Nummer 1 (Festnetz)",
+                "Nummer 2 (Mobil Vater)",
+                "Nummer 3 (Mobil Mutter)"
+            ]
+        },
+        {
+            "text": "Staatsangehörigkeit(en) des Schülers/der Schülerin",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Geburtsland des Schülers/der Schülerin",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Zuzug nach Deutschland (Schüler/in) - Datum/Jahr",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Staatsangehörigkeit(en) des Vaters",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Geburtsland des Vaters",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Staatsangehörigkeit(en) der Mutter",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Geburtsland der Mutter",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Gibt es Geschwister am Luisen-Gymnasium? (Falls ja, bitte Name undKlasse angeben)",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Verkehrssprache in der Familie",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Sorgerecht (Nur bei getrenntlebenden Erziehungsberechtigten)",
+            "type": "multiple",
+            "isRequired": false,
+            "options": [
+                "Ich besitze das alleinige Sorgerecht (Nachweis erforderlich)",
+                "Ich führe die Anmeldung im Einverständnis mit dem anderen Elternteil durch"
+            ]
+        },
+        {
+            "text": "Jetzige Grundschule",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Einschulungsjahr",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Wurde eine Klasse wiederholt oder übersprungen? (Falls ja: welche?)",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Name der letzten Klassenleitung",
+            "type": "short",
+            "isRequired": false
+        },
+        {
+            "text": "Impfnachweis (Masern) liegt vor?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja",
+                "Nein"
+            ]
+        },
+        {
+            "text": "Teilnahme am Unterricht in:",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Evangelische Religion",
+                "Katholische Religion",
+                "Praktische Philosophie"
+            ]
+        },
+        {
+            "text": "Kann Ihr Kind schwimmen? (Falls ja: Welches Abzeichen?)",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "Hat Ihr Kind eine Lese-Rechtschreib-Schwäche (LRS)?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja",
+                "Nein"
+            ]
+        },
+        {
+            "text": "Hat Ihr Kind eine Dyskalkulie (Rechenschwäche)?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja",
+                "Nein"
+            ]
+        },
+        {
+            "text": "Gibt es Medikamente, Krankheiten oder besondere Umstände, von denen wir wissen müssen?",
+            "type": "long",
+            "isRequired": true
+        },
+        {
+            "text": "Interesse an Mittagsbetreuung",
+            "type": "multiple",
+            "isRequired": false,
+            "options": [
+                "Ja, Montag bis Donnerstag",
+                "Zusätzlich auch freitags (verkürzt)"
+            ]
+        },
+        {
+            "text": "Einwilligung Veröffentlichung Homepage (Ich stimme zu für:)",
+            "type": "multiple",
+            "isRequired": false,
+            "options": [
+                "Einzelfotos",
+                "Gruppenfotos mit meinem Kind",
+                "Videos"
+            ]
+        },
+        {
+            "text": "Einwilligung Veröffentlichung Jahrbuch (Ich stimme zu für:)",
+            "type": "multiple",
+            "isRequired": false,
+            "options": [
+                "Einzelfotos",
+                "Gruppenfotos mit meinem Kind"
+            ]
+        },
+        {
+            "text": "Einwilligung sonstige Internetauftritte (Ich stimme zu für:)",
+            "type": "multiple",
+            "isRequired": false,
+            "options": [
+                "Einzelfotos",
+                "Gruppenfotos mit meinem Kind",
+                "Videos"
+            ]
+        },
+        {
+            "text": "Ich bin damit einverstanden, dass für den Schülerausweis ein Fotograf beauftragt und Daten übermittelt werden.",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja",
+                "Nein"
+            ]
+        },
+        {
+            "text": "Ich bin damit einverstanden, dass der Name meines Kindes für schulische Wettkämpfe (Informatik-Bieber etc.) für mögliche Auszeichnungen übermittelt werden darf.",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja",
+                "Nein"
+            ]
+        },
+        {
+            "text": "Kenntnisnahmen und Verpflichtungen",
+            "type": "multiple",
+            "isRequired": true,
+            "options": [
+                "Ich habe die VO-DV I (Datenschutz) zur Kenntnis genommen.",
+                "Ich bestätige die Teilnahme meines Kindes am koedukativen Sport-/Schwimmunterricht.",
+                "Ich bestätige die verpflichtende Teilnahme an Klassen- und Studienfahrten.",
+                "Ich bestätige die Richtigkeit aller gemachten Angaben."
+            ]
+        },
+        {
+            "text": "Mein Kind würde gerne mit folgenden Kindern in eine Klasse gehen (keine Garantie):",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}

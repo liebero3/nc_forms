@@ -1,0 +1,101 @@
+{
+    "title": "Evaluation Lernzeiten - Lehrkräfte",
+    "description": "Bitte bewerten Sie die folgenden Aussagen auf einer Skala von 1 (stimme gar nicht zu) bis 6 (stimme voll zu); k.A. = keine Angabe.",
+    "share_with_group": "admin",
+    "questions": [
+        {
+            "text": "Die Inhalte der Lernzeit-Aufgaben sind gut mit dem Fachunterricht abgestimmt.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die fachlichen Absprachen zur Lernzeit funktionieren im Kollegium gut.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich erhalte durch die Lernzeit (oder den Lernplaner) wertvolle Rückmeldungen über Lernprobleme meiner Schüler*innen, die ich im Fachunterricht aufgreifen kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Schüler*innen zeigen durch die Lernzeit eine höhere Selbstständigkeit.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich beobachte durch die Lernzeit fachliche Lernfortschritte.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Lernzeit trägt zur Erreichung der fachlichen Lernziele bei.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Vorbereitung der Lernzeit erhöht meine Arbeitsbelastung spürbar.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Für die Lernzeit entsteht zusätzlicher organisatorischer Aufwand.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die aktuelle Struktur der Lernzeit erleichtert meinen Arbeitsalltag.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich habe ausreichend Ressourcen, um die Lernzeit gut umzusetzen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich kann der Schülerschaft in der Lernzeit angemessen differenzierte Angebote machen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich habe in der Lernzeit ausreichend Zeit, auf einzelne Schüler*innen individuell einzugehen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich kann mich in der Lernzeit überwiegend auf die fachliche Unterstützung konzentrieren.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Schüler*innen profitieren in heterogenen Lerngruppen erkennbar von der Lernzeit.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Was unterstützt Sie bei der Umsetzung der Lernzeit?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "Was hindert Sie aktuell an einer guten Umsetzung der Lernzeit?",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}

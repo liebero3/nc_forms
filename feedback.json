@@ -1,0 +1,105 @@
+{
+    "title": "Feedback-Check: 4 Wochen Lernzeit",
+    "description": "Wichtig: Dieser Bogen ist anonym. Bitte schreibe deinen Namen nicht darauf. Wir möchten ehrlich wissen, wie es für dich läuft, damit wir die Lernzeiten für alle verbessern können.",
+    "share_with_group": "",
+    "questions": [
+        {
+            "text": "Wie wählst du deinen Raum aus? (Bitte ehrlich sein!)",
+            "type": "multiple",
+            "isRequired": true,
+            "options": [
+                "Ich gehe dahin, wo meine Freunde sind.",
+                "Ich gehe dahin, wo es am ruhigsten ist.",
+                "Ich gehe dahin, wo die Lehrkraft ist, die mir am besten helfen kann.",
+                "Sonstiges"
+            ]
+        },
+        {
+            "text": "Wie bewertest du die Arbeitsatmosphäre: In den Räumen war es ruhig genug zum Arbeiten. (1 = -- schlecht, 5 = ++ super)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Wie bewertest du die Arbeitsatmosphäre: Ich habe immer einen Platz gefunden. (1 = -- schlecht, 5 = ++ super)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Wie bewertest du die Arbeitsatmosphäre: Die Lehrkräfte haben für Ruhe gesorgt. (1 = -- schlecht, 5 = ++ super)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Die MENGE der Aufgaben war meistens:",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Viel zu viel – ich bin nie fertig geworden.",
+                "Genau richtig – ich war gut beschäftigt.",
+                "Zu wenig – ich hatte oft Langeweile."
+            ]
+        },
+        {
+            "text": "Die SCHWIERIGKEIT der Aufgaben war meistens:",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Zu schwer – ich konnte sie oft nicht alleine lösen.",
+                "Genau richtig – ich musste nachdenken, habe es aber geschafft.",
+                "Zu leicht – ich habe nichts Neues gelernt."
+            ]
+        },
+        {
+            "text": "Die Aufgabenstellung war:",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Klar verständlich.",
+                "Oft unklar (ich wusste nicht, was ich tun soll)."
+            ]
+        },
+        {
+            "text": "Meine Selbstorganisation: Ich hatte meine Materialien (Stifte, Hefte, Buch) immer dabei. (1 = Trifft gar nicht zu, 5 = Trifft voll zu)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Meine Selbstorganisation: Ich habe sofort angefangen zu arbeiten (ohne Trödeln). (1 = Trifft gar nicht zu, 5 = Trifft voll zu)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Meine Selbstorganisation: Ich habe mich nicht von Freunden ablenken lassen. (1 = Trifft gar nicht zu, 5 = Trifft voll zu)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Meine Selbstorganisation: Wenn ich Hilfe brauchte, habe ich mich getraut zu fragen. (1 = Trifft gar nicht zu, 5 = Trifft voll zu)",
+            "type": "linearscale",
+            "isRequired": true
+        },
+        {
+            "text": "Was fällt dir bei der Selbstorganisation noch schwer?",
+            "type": "multiple",
+            "isRequired": false,
+            "options": [
+                "Mich zu motivieren, überhaupt anzufangen.",
+                "Leise zu sein und nicht zu quatschen.",
+                "Mein Handy (falls erlaubt/vorhanden) wegzulegen.",
+                "Mir die Zeit richtig einzuteilen.",
+                "Zu wissen, welche Aufgabe ich zuerst machen soll.",
+                "Sonstiges"
+            ]
+        },
+        {
+            "text": "Was läuft bei den Lernzeiten schon richtig gut? (Lob)",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "Was nervt dich oder was müssen wir dringend ändern? (Kritik/Wunsch)",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}

@@ -1,0 +1,107 @@
+{
+    "title": "Evaluation Lernzeiten - Schüler*innen",
+    "description": "Bitte bewerte die folgenden Aussagen. 1 heißt 'stimme gar nicht zu', 6 heißt 'stimme voll zu'; k.A. = keine Angabe.",
+    "share_with_group": "admin",
+    "questions": [
+        {
+            "text": "Ich habe alle Materialien dabei, die ich für die Arbeit in der Lernzeit brauche.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich plane meine Arbeitszeit so, dass ich die Lernzeit-Aufgaben in der vorgegebenen Zeit in der Schule abschließen kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Menge der Aufgaben in der Lernzeit ist für mich genau richtig (weder zu viel noch zu wenig).",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Der Wechsel zum Lernzeit-Raum (falls notwendig) ist in der Pause gut zu bewältigen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Lernzeit-Aufgaben der Lehrkräfte sind so aufgebaut, dass ich die Arbeitsschritte sofort nachvollziehen kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Mein Lernplaner wird regelmäßig durch die Klassenleitung eingesehen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Meine Fachlehrer*innen greifen die Aufgaben aus der Lernzeit im Unterricht wieder auf.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Lernzeit-Aufgaben sind abwechslungsreich und interessant gestaltet.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich bin motiviert, die Lernzeit konzentriert zu nutzen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Lernzeit ist so gestaltet, dass ich konzentriert und störungsfrei arbeiten kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "In der Lernzeit halten sich die meisten an die vereinbarten Regeln, sodass man gut arbeiten kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich traue mich in der Lernzeit, die Lehrkraft zu fragen, wenn ich etwas nicht verstehe.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Wenn erlaubt, hilft mir die Zusammenarbeit mit Mitschüler*innen in der Lernzeit weiter.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Aufgaben in der Lernzeit helfen mir, den Unterrichtsstoff besser zu verstehen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich fühle mich durch die Aufgaben in der Lernzeit besser auf Klassenarbeiten oder Tests vorbereitet.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Was sollen wir an der Lernzeit unbedingt beibehalten?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "Was sollten wir an der Lernzeit als Erstes verändern?",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}

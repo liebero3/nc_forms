@@ -1,0 +1,17 @@
+{
+  "title": "Sample form",
+  "description": "Anonymized example form definition",
+  "questions": [
+    {
+      "text": "Pseudo student id",
+      "type": "short",
+      "isRequired": true
+    },
+    {
+      "text": "Participation level",
+      "type": "multiple_unique",
+      "isRequired": false,
+      "options": ["E1", "E2", "E3"]
+    }
+  ]
+}

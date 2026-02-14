@@ -1,0 +1,42 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Virtual env / python cache
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated outputs
+artifacts/
+reports/
+
+# Local-only data (may contain personal data)
+local_data/
+
+# High-risk data file types (allow only explicit anonymized samples in fixtures)
+*.dat
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.ods
+!fixtures/**/*.sample.dat
+!fixtures/**/*.sample.csv
+!fixtures/**/*.sample.tsv
+
+# Historic/raw Nextcloud dumps
+form_submissions_*
+form_details*.json
+forms_list*.json
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

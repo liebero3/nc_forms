@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ncforms-school"
+version = "0.1.0"
+description = "School-specific workflows built on ncforms-core"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "ncforms-core>=0.1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,84 @@
+{
+    "title": "Beispiel Umfrage",
+    "description": "Dies ist eine automatisch generierte Umfrage mit allen möglichen Fragetypen.",
+    "share_with_group": "admin",
+    "_comment": "Dieses JSON definiert eine Umfrage für Nextcloud Forms. Die 'questions' Liste enthält verschiedene Fragetypen.",
+    "questions": [
+        {
+            "text": "Wie heißt du? (Kurzer Text)",
+            "type": "short",
+            "isRequired": true,
+            "_comment": "Typ 'short': Eine kurze Textantwort (einzeilig)."
+        },
+        {
+            "text": "Erzähle etwas über dich. (Langer Text)",
+            "type": "long",
+            "isRequired": false,
+            "_comment": "Typ 'long': Eine lange Textantwort (mehrzeilig)."
+        },
+        {
+            "text": "Welche Farben magst du? (Mehrfachauswahl)",
+            "type": "multiple",
+            "isRequired": true,
+            "options": [
+                "Rot",
+                "Grün",
+                "Blau",
+                "Gelb"
+            ],
+            "_comment": "Typ 'multiple': Checkboxen. Der Benutzer kann eine oder mehrere Optionen auswählen."
+        },
+        {
+            "text": "Wähle deine Lieblingsfrucht. (Einfachauswahl / Checkbox)",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Apfel",
+                "Banane",
+                "Kirsche"
+            ],
+            "_comment": "Typ 'multiple_unique': Radio-Buttons. Der Benutzer kann genau eine Option auswählen."
+        },
+        {
+            "text": "Wähle ein Land. (Dropdown)",
+            "type": "dropdown",
+            "isRequired": false,
+            "options": [
+                "Deutschland",
+                "Österreich",
+                "Schweiz"
+            ],
+            "_comment": "Typ 'dropdown': Ähnlich wie 'multiple_unique', aber als Dropdown-Liste dargestellt."
+        },
+        {
+            "text": "Wann ist dein Geburtstag? (Datum)",
+            "type": "date",
+            "isRequired": false,
+            "_comment": "Typ 'date': Zeigt einen Kalender zur Auswahl eines Datums."
+        },
+        {
+            "text": "Wann stehst du auf? (Zeit)",
+            "type": "time",
+            "isRequired": false,
+            "_comment": "Typ 'time': Zeigt ein Menü zur Auswahl einer Uhrzeit."
+        },
+        {
+            "text": "Lade eine Datei hoch (Datei)",
+            "type": "file",
+            "isRequired": false,
+            "_comment": "Typ 'file': Ermöglicht das Hochladen einer oder mehrerer Dateien."
+        },
+        {
+            "text": "Wie gut findest du das? (Lineare Skala)",
+            "type": "linearscale",
+            "isRequired": false,
+            "_comment": "Typ 'linearscale': Eine lineare Skala (z.B. Likert-Skala) zur Bewertung."
+        },
+        {
+            "text": "Wähle eine Farbe (Farbe)",
+            "type": "color",
+            "isRequired": false,
+            "_comment": "Typ 'color': Auswahl einer Farbe (Hex-String)."
+        }
+    ]
+}

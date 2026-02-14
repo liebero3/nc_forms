@@ -1,0 +1,27 @@
+{
+    "title": "Exit Ticket: Quadratische Gleichungen",
+    "description": "Bitte bearbeite die folgenden zwei Aufgaben zum Abschluss der Stunde.",
+    "share_with_group": "",
+    "questions": [
+        {
+            "text": "Dein Name",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "1. Gib eine Gleichung in der Form x² + px + q = 0 an, die die Lösungsmenge L = {4; -3} besitzt.",
+            "type": "short",
+            "isRequired": true
+        },
+        {
+            "text": "2. Zerlege in Linearfaktoren und bestimme die Lösungsmenge für die Gleichung: x² - 6x + 8 = 0",
+            "type": "long",
+            "isRequired": true
+        },
+        {
+            "text": "Wie verständlich war das Thema heute für dich? (1 = gar nicht, 5 = vollkommen verständlich)",
+            "type": "linearscale",
+            "isRequired": false
+        }
+    ]
+}

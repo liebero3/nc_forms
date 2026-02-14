@@ -1,0 +1,95 @@
+{
+    "title": "Evaluation Lernzeiten - Eltern & Erziehungsberechtigte",
+    "description": "Bitte bewerten Sie die folgenden Aussagen. Die Skala reicht von 'stimme gar nicht zu' (1) bis 'stimme voll zu' (6); k.A. = keine Angabe.",
+    "share_with_group": "admin",
+    "questions": [
+        {
+            "text": "Ich finde es grundsätzlich sinnvoll, dass die Lernzeit an unserer Schule eingeführt wurde.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Durch die Lernzeit hat mein Kind gelernt, eigenverantwortlicher zu arbeiten.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Mein Kind schafft es, die Lernzeit-Aufgaben vollständig während der Schulzeit zu erledigen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Mein Kind erhält im Rahmen der Lernzeit Aufgaben und Unterstützung, die seinem individuellen Lernstand entsprechen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Mein Kind weiß, wie die Lernzeiten strukturiert sind und was in dieser Zeit erwartet wird.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Mein Kind kann seine Lernzeit-Aufgaben in den Lernzeiten zunehmend selbstständig planen und bearbeiten.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Mein Kind berichtet von einer ruhigen und konzentrierten Arbeitsatmosphäre während der Lernzeiten.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die zur Verfügung gestellten Lernzeit-Materialien und digitalen Medien unterstützen das selbstständige Lernen meines Kindes gut.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Der Lernplaner gibt mir einen guten Einblick in das Arbeitsverhalten meines Kindes.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Die Rückmeldungen der Lehrkräfte im Lernplaner sind für mich verständlich und hilfreich.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich habe trotz der Verlagerung in die Schule einen ausreichenden Überblick über den Leistungsstand meines Kindes.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Ich fühle mich ausreichend über die Inhalte und Ziele der Lernzeit informiert.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Bei Fragen oder Rückmeldungen zur Lernzeit finde ich in der Schule leicht eine passende Ansprechperson.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "Empfinden Sie die Einführung der Lernzeit als Bereicherung oder eher als zusätzlichen Stressfaktor für den Familienalltag?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "Was gefällt Ihnen besonders gut oder was sollten wir verbessern?",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}

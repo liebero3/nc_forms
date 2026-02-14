@@ -1,0 +1,89 @@
+{
+    "title": "Evaluation Elternsprechtag (WebUntis)",
+    "description": "Liebe Eltern, um den Elternsprechtag für Sie effizienter zu gestalten, haben wir erstmals ein digitales Buchungssystem genutzt. Ihre Rückmeldung ist entscheidend, um zu entscheiden, ob wir dieses System beibehalten oder anpassen. Die Umfrage dauert ca. 3 Minuten.",
+    "share_with_group": "",
+    "questions": [
+        {
+            "text": "Wie verständlich war die Anleitung/Beschreibung zur Nutzung des neuen Buchungssystems?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Sehr verständlich",
+                "Eher verständlich",
+                "Teils / teils",
+                "Eher unverständlich",
+                "Sehr unverständlich / Keine Anleitung gefunden"
+            ]
+        },
+        {
+            "text": "Wie beurteilen Sie die Handhabung der Eingabemaske (Auswahl der Zeiträume und Lehrkräfte)?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Die Bedienung war intuitiv und einfach.",
+                "Die Bedienung war machbar, aber etwas umständlich.",
+                "Die Bedienung war kompliziert und unübersichtlich."
+            ]
+        },
+        {
+            "text": "War für Sie im System deutlich erkennbar, welche Lehrkräfte von sich aus Gesprächsbedarf mit Ihnen angemeldet hatten?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja, das war sofort ersichtlich.",
+                "Nein, das war nicht klar zu erkennen.",
+                "Es gab keine Gesprächsanfragen seitens der Lehrkräfte."
+            ]
+        },
+        {
+            "text": "Wie bewerten Sie die vom System erstellten Pausen/Wartezeiten zwischen Ihren Terminen?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Optimal: Ich konnte direkt von Termin zu Termin gehen.",
+                "Angemessen: Es gab kurze Pausen, die aber akzeptabel waren.",
+                "Zu lang: Ich hatte unnötig viel Leerlauf zwischen den Gesprächen.",
+                "Zu kurz: Die Wegezeit zwischen den Räumen war kaum zu schaffen."
+            ]
+        },
+        {
+            "text": "Konnten Sie Termine bei allen gewünschten Lehrkräften buchen?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja, alle Wünsche wurden erfüllt.",
+                "Nein, einige gewünschte Termine kamen nicht zustande.",
+                "Nein, ich habe kaum/keine Termine bekommen."
+            ]
+        },
+        {
+            "text": "Hat das System es Ihnen erleichtert, auch Termine bei Fachlehrkräften (z.B. Nebenfächer, die Ihr Kind nur 1x pro Woche hat) zu bekommen?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Ja, deutlich einfacher als früher.",
+                "Kein Unterschied feststellbar.",
+                "Nein, es war schwieriger als früher.",
+                "Weiß nicht / Wir sind neu an der Schule."
+            ]
+        },
+        {
+            "text": "Wenn Sie das neue System (WebUntis) mit dem früheren Verfahren (Terminabsprache über die Kinder) vergleichen: Welches bevorzugen Sie?",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Eindeutig das neue digitale System.",
+                "Eher das neue System.",
+                "Unentschieden.",
+                "Eher das alte Verfahren.",
+                "Eindeutig das alte Verfahren.",
+                "Kann ich nicht beurteilen (z.B. Eltern der 5. Klassen)."
+            ]
+        },
+        {
+            "text": "Was möchten Sie uns sonst noch mitteilen? (Hier ist Platz für Lob, Kritik an konkreten Funktionen oder Verbesserungsvorschläge für das nächste Mal)",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}

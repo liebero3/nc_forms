@@ -1,0 +1,299 @@
+{
+    "title": "Finaler Evaluationsbogen: Lernzeiten (Kurzfassung)",
+    "description": "Evaluation für Eltern, Schüler*innen und Lehrkräfte zur Einführung der Lernzeiten",
+    "share_with_group": "admin",
+    "questions": [
+        {
+            "text": "Ich bin:",
+            "type": "multiple_unique",
+            "isRequired": true,
+            "options": [
+                "Elternteil / Erziehungsberechtigte(r)",
+                "Schüler*in",
+                "Lehrkraft"
+            ]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Ich finde es grundsätzlich sinnvoll, dass die Lernzeit an unserer Schule eingeführt wurde.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Durch die Lernzeit hat mein Kind gelernt, eigenverantwortlicher zu arbeiten.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Mein Kind schafft es, die Lernzeit-Aufgaben vollständig während der Schulzeit zu erledigen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Mein Kind erhält im Rahmen der Lernzeit Aufgaben und Unterstützung, die seinem individuellen Lernstand entsprechen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Mein Kind weiß, wie die Lernzeiten strukturiert sind und was in dieser Zeit erwartet wird.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Mein Kind kann seine Lernzeit-Aufgaben in den Lernzeiten zunehmend selbstständig planen und bearbeiten.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Mein Kind berichtet von einer ruhigen und konzentrierten Arbeitsatmosphäre während der Lernzeiten.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Die zur Verfügung gestellten Lernzeit-Materialien und digitalen Medien unterstützen das selbstständige Lernen meines Kindes gut.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Der Lernplaner gibt mir einen guten Einblick in das Arbeitsverhalten meines Kindes.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Die Rückmeldungen der Lehrkräfte im Lernplaner sind für mich verständlich und hilfreich.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Ich habe trotz der Verlagerung in die Schule einen ausreichenden Überblick über den Leistungsstand meines Kindes.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Ich fühle mich ausreichend über die Inhalte und Ziele der Lernzeit informiert.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Bei Fragen oder Rückmeldungen zur Lernzeit finde ich in der Schule leicht eine passende Ansprechperson.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Empfinden Sie die Einführung der Lernzeit als Bereicherung oder eher als zusätzlichen Stressfaktor für den Familienalltag?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "TEIL 1 - ELTERN: Was gefällt Ihnen besonders gut oder was sollten wir verbessern?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Ich habe alle Materialien dabei, die ich für die Arbeit in der Lernzeit brauche.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Ich plane meine Arbeitszeit so, dass ich die Lernzeit-Aufgaben in der vorgegebenen Zeit in der Schule abschließen kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Die Menge der Aufgaben in der Lernzeit ist für mich genau richtig (weder zu viel noch zu wenig).",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Der Wechsel zum Lernzeit-Raum (falls notwendig) ist in der Pause gut zu bewältigen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Die Lernzeit-Aufgaben der Lehrkräfte sind so aufgebaut, dass ich die Arbeitsschritte sofort nachvollziehen kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Mein Lernplaner wird regelmäßig durch die Klassenleitung eingesehen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Meine Fachlehrer*innen greifen die Aufgaben aus der Lernzeit im Unterricht wieder auf.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Die Lernzeit-Aufgaben sind abwechslungsreich und interessant gestaltet.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Ich bin motiviert, die Lernzeit konzentriert zu nutzen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Die Lernzeit ist so gestaltet, dass ich konzentriert und störungsfrei arbeiten kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: In der Lernzeit halten sich die meisten an die vereinbarten Regeln, sodass man gut arbeiten kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Ich traue mich in der Lernzeit, die Lehrkraft zu fragen, wenn ich etwas nicht verstehe.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Wenn erlaubt, hilft mir die Zusammenarbeit mit Mitschüler*innen in der Lernzeit weiter.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Die Aufgaben in der Lernzeit helfen mir, den Unterrichtsstoff besser zu verstehen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Ich fühle mich durch die Aufgaben in der Lernzeit besser auf Klassenarbeiten oder Tests vorbereitet.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Was sollen wir an der Lernzeit unbedingt beibehalten?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "TEIL 2 - SCHÜLER*INNEN: Was sollten wir an der Lernzeit als Erstes verändern?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die Inhalte der Lernzeit-Aufgaben sind gut mit dem Fachunterricht abgestimmt.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die fachlichen Absprachen zur Lernzeit funktionieren im Kollegium gut.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Ich erhalte durch die Lernzeit (oder den Lernplaner) wertvolle Rückmeldungen über Lernprobleme meiner Schüler*innen, die ich im Fachunterricht aufgreifen kann.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die Schüler*innen zeigen durch die Lernzeit eine höhere Selbstständigkeit.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Ich beobachte durch die Lernzeit fachliche Lernfortschritte.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die Lernzeit trägt zur Erreichung der fachlichen Lernziele bei.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die Vorbereitung der Lernzeit erhöht meine Arbeitsbelastung spürbar.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Für die Lernzeit entsteht zusätzlicher organisatorischer Aufwand.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die aktuelle Struktur der Lernzeit erleichtert meinen Arbeitsalltag.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Ich habe ausreichend Ressourcen, um die Lernzeit gut umzusetzen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Ich kann der Schülerschaft in der Lernzeit angemessen differenzierte Angebote machen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Ich habe in der Lernzeit ausreichend Zeit, auf einzelne Schüler*innen individuell einzugehen.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Ich kann mich in der Lernzeit überwiegend auf die fachliche Unterstützung konzentrieren.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Die Schüler*innen profitieren in heterogenen Lerngruppen erkennbar von der Lernzeit.",
+            "type": "multiple_unique",
+            "isRequired": false,
+            "options": ["1 - stimme gar nicht zu", "2", "3", "4", "5", "6 - stimme voll zu", "k.A."]
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Was unterstützt Sie bei der Umsetzung der Lernzeit?",
+            "type": "long",
+            "isRequired": false
+        },
+        {
+            "text": "TEIL 3 - LEHRKRÄFTE: Was hindert Sie aktuell an einer guten Umsetzung der Lernzeit?",
+            "type": "long",
+            "isRequired": false
+        }
+    ]
+}
