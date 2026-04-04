@@ -9,7 +9,7 @@ description = "Core toolkit for Nextcloud Forms workflows"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-  "nc-py-api>=0.24,<0.25",
+  "nc-py-api>=0.24,<0.31",
   "python-dotenv>=1.0",
 ]
 
